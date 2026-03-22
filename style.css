@@ -1,0 +1,436 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.sky {
+    position: relative;
+}
+
+.sky img {
+    width: 100%;
+    height: 330px;
+}
+
+.tophouse {
+    position: absolute;
+    top: 28px;
+    right: 0;
+    left: 0;
+}
+
+.tophouse img {
+    width: 100%;
+}
+
+.Aeroplane {
+    position: absolute;
+    top: 0;
+}
+
+.Aeroplane img {
+    width: 340px;
+    animation-name: Aeroplane;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+.bird1 {
+    position: absolute;
+    top: 35px;
+    left: 450px;
+}
+
+.bird1 img {
+    width: 180px;
+}
+
+.bird2 {
+    position: absolute;
+    top: 30px;
+    left: 1100px;
+}
+
+.bird2 img {
+    width: 180px;
+}
+
+.helicopter {
+    position: absolute;
+    top: 80px;
+}
+
+.helicopter img {
+    width: 200px;
+    animation-name: helicopter;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+.greenlane {
+    background-color: #58F758;
+    width: 100%;
+    height: 14px;
+    margin-top: -5px;
+}
+
+.man {
+    position: absolute;
+    top: 205px;
+}
+
+.man img {
+    width: 130px;
+    animation-name: man;
+    animation-duration: 14s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+.woman {
+    position: absolute;
+    top: 220px;
+}
+
+.woman img {
+    width: 130px;
+    animation-name: man;
+    animation-duration: 14s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+.road1 {
+    position: relative;
+}
+
+.road1 img {
+    width: 100%;
+    height: 185px;
+}
+
+.taxi {
+    position: absolute;
+    top: 320px;
+
+}
+
+.taxi img {
+    width: 140px;
+    animation-name: taxi;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+.motorcycle {
+    position: absolute;
+    top: 328px;
+}
+
+.motorcycle img {
+    width: 120px;
+    animation-name: motorcycle;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+.truck {
+    position: absolute;
+    top: 400px;
+}
+
+.truck img {
+    width: 140px;
+    animation-name: truck;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+.blacklane {
+    background-color: #313030;
+    width: 100%;
+    height: 65px;
+    margin-top: -5px;
+    position: relative;
+}
+
+.streetlight1 {
+    position: absolute;
+    top: 440px;
+    left: 150px;
+}
+
+.streetlight1 img {
+    width: 100px;
+}
+
+.oneway1 {
+    position: absolute;
+    top: 425px;
+    left: 260px;
+}
+
+.oneway1 img {
+    width: 180px;
+}
+
+.streetlight2 {
+    position: absolute;
+    top: 440px;
+    left: 510px;
+}
+
+.streetlight2 img {
+    width: 100px;
+}
+
+.streetlight3 {
+    position: absolute;
+    top: 440px;
+    right: 590px;
+}
+
+.streetlight3 img {
+    width: 100px;
+}
+
+.streetlight4 {
+    position: absolute;
+    top: 440px;
+    right: 310px;
+}
+
+.streetlight4 img {
+    width: 100px;
+}
+
+.streetlight5 {
+    position: absolute;
+    top: 440px;
+    right: 10px;
+}
+
+.oneway2 {
+    position: absolute;
+    top: 425px;
+    right: 130px;
+}
+
+.oneway2 img {
+    width: 180px;
+}
+
+.streetlight5 img {
+    width: 100px;
+}
+
+.road2 {
+    position: relative;
+}
+
+.road2 img {
+    width: 100%;
+    height: 185px;
+}
+
+.sportcar {
+    position: absolute;
+    top: 610px;
+}
+
+.sportcar img {
+    width: 150px;
+    animation-name: sportcar;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+.taxi2 {
+    position: absolute;
+    top: 670px;
+}
+
+.taxi2 img {
+    width: 150px;
+    animation-name: taxi2;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+.sandtruck {
+    position: absolute;
+    top: 640px;
+    left: 100px;
+}
+
+.sandtruck img {
+    width: 150px;
+    animation-name: sandtruck;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+.bicycle {
+    position: absolute;
+    top: 655px;
+}
+
+.bicycle img {
+    width: 115px;
+    animation-name: taxi2;
+    animation-duration: 11s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+@keyframes Aeroplane {
+    from {
+        transform: translate(-350px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes helicopter {
+    from {
+        transform: translate(-350px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes man {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes woman {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes taxi {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes motorcycle {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes truck {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes sportcar {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes taxi2 {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes sandtruck {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
+
+@keyframes bicycle {
+    from {
+        transform: translate(-200px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0);
+    }
+}
